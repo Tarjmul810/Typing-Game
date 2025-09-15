@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+@keyframes gradient {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.bg-gradient-animation {
+  background: linear-gradient(-45deg, #c2e9fb, #a1c4fd, #fbc2eb, #fad0c4);
+  background-size: 400% 400%;
+  animation: gradient 12s ease infinite;
+}
+
+.backdrop-blur-md {
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+.glass {
+  background-color: rgba(255, 255, 255, 0.5);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
